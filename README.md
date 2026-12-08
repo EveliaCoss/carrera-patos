@@ -1,5 +1,7 @@
 # Carrera de Patos
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961247.svg)](https://doi.org/10.5281/zenodo.24961247)
+
 Carrera de obstáculos en vivo para la clase. Los alumnos entran desde su celular o laptop con el código de
 la sala (o escaneando el QR), eligen uno de 95 patitos de hule disfrazados (clásicos, Halloween y Día de Muertos), un ícono y su nombre, y nadan
 por el lago esquivando obstáculos. Gana quien llega primero a la meta.
